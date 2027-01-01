@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Un respiro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --fondo: #f5e8d8;
+  --hoja: #fffaf2;
+  --tinta: #3b271f;
+  --suave: #6f4f40;
+  --teja: #963d27;
+  --miel: #c57d12;
+  --boton: #fff;
+  --borde: color-mix(in srgb, var(--suave) 22%, transparent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --fondo: #1a1715;
+    --hoja: #2b2522;
+    --tinta: #fff1e5;
+    --suave: #d8c1ad;
+    --teja: #f0a084;
+    --miel: #edbc62;
+    --boton: #281914;
+    --borde: rgb(255 255 255 / 12%);
+  }
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  min-height: 100vh;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background:
+    radial-gradient(circle at 12% 5%, color-mix(in srgb, var(--miel) 17%, transparent), transparent 25rem),
+    var(--fondo);
+  color: var(--tinta);
+  font: 1.0625rem/1.6 Nunito, system-ui, sans-serif;
+}
+main {
+  max-width: 40rem;
+  margin: auto;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+section, header {
+  margin-bottom: 1.25rem;
+  padding: clamp(1.4rem, 4vw, 2rem);
+  border: 1px solid var(--borde);
+  border-radius: 1.5rem;
+  background: var(--hoja);
+  box-shadow: 0 1rem 2.5rem rgb(67 41 31 / 7%);
+  scroll-margin-top: 1rem;
+}
+header {
+  position: relative;
+  overflow: hidden;
+  padding-top: clamp(1.8rem, 5vw, 2.6rem);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--teja) 7%, var(--hoja)), var(--hoja) 60%);
+}
+header::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: .55rem;
+  background: repeating-linear-gradient(135deg, var(--teja) 0 14px, transparent 14px 22px, var(--miel) 22px 36px, transparent 36px 44px);
+  content: "";
+}
+h1, h2, h3 {
+  font-family: Lora, Georgia, serif;
+  line-height: 1.2;
+}
+h1 {
+  margin: .65rem 0 1rem;
+  color: var(--teja);
+  font-size: clamp(2.8rem, 12vw, 4.3rem);
+  letter-spacing: -.04em;
+}
+h2 {
+  margin-bottom: .85rem;
+  font-size: 1.65rem;
+}
+h3 {
+  font-size: 1.2rem;
+}
+.ruta {
+  color: var(--suave);
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.sub {
+  color: var(--suave);
+}
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 3.25rem;
+  margin-top: 1.25rem;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--teja);
+  color: var(--boton);
+  font: 700 1.0625rem Nunito, system-ui, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: filter .18s ease, transform .18s ease;
+}
+.btn:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li, article {
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--borde);
+}
+.enlaces {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .6rem;
+  margin-top: .75rem;
+}
+.enlaces a {
+  display: grid;
+  place-items: center;
+  min-height: 2.9rem;
+  border: 1px solid color-mix(in srgb, var(--teja) 55%, transparent);
+  border-radius: .85rem;
+  background: color-mix(in srgb, var(--teja) 6%, var(--hoja));
+  color: var(--teja);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .18s ease, transform .18s ease;
+}
+.enlaces a:hover {
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--teja) 14%, var(--hoja));
+}
+.mensajes article:not(:first-of-type) {
+  margin-top: .35rem;
+  padding: .65rem 0 .65rem 1rem;
+  border-top: 0;
+  border-left: 3px solid color-mix(in srgb, var(--teja) 55%, transparent);
+}
+.firma {
+  padding: .2rem 0 1rem;
+  color: var(--suave);
+  text-align: center;
+  font-size: .95rem;
+}
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--miel);
+  outline-offset: 3px;
+}
+[hidden] {
+  display: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="ruta">De Guadalajara a Madrid</p>
+    <h1>Un respiro</h1>
+    <p>Sofi, una postal para abrir cuando tengas un ratito. No hace falta contestar nada.</p>
+    <a class="btn" href="#musica">Ponme música</a>
+  </header>
+
+  <section id="musica">
+    <h2>Para ir sonando</h2>
+    <ul id="lista"></ul>
+    <button class="btn" id="mas">Ver dos canciones más</button>
+  </section>
+
+  <section class="mensajes">
+    <h2>Un guiño</h2>
+    <article>
+      <h3>Flor silvestre</h3>
+      <p class="sub">Aguanta el viento, sigue en pie y desayuna a horas muy raras.</p>
+    </article>
+    <article>
+      <p>Hay flores que no piden jardín para florecer. Tú eres de esas.</p>
+    </article>
+    <article>
+      <p>Que este año te devuelva con cariño todo lo que das.</p>
+    </article>
+    <article>
+      <p>No hace falta estar cerca para desearte bonito.</p>
+    </article>
+    <article>
+      <p>Si un día pesa, recuerda todo lo que ya has podido sostener.</p>
+    </article>
+    <article>
+      <p>Entre Guadalajara y Madrid hay un océano, y aun así cabe un abrazo.</p>
+    </article>
+  </section>
+
+  <p class="firma">Con cariño, Frank</p>
+</main>
+<script>
+const canciones = [
+  ["Depende","Jarabe de Palo","Para mirar el día con otros ojos.","dgf5QlcyTFY","6Tie5NWiIJflBsAiY7dFAO"],
+  ["Bonito","Jarabe de Palo","Para arrancar de buenas.","xxhET61yB1A","2Dw0x1qj6mTgbu9Sl67sCw"],
+  ["Días de verano","Amaral","Para cuando apriete el frío de enero.","G-MH-7BmAhc","30KZ5Td6j3AWUEmWpykEHY"],
+  ["Girasoles","Rozalén","Para la flor silvestre.","0228mfBzZEk","1v6bkOaiQjAviytgDVNB6m"],
+  ["Las flores","Café Tacvba","Un saludo desde México.","zJvMwTgWcP0","0oakHTPj4SF7Si0NAsLwi8"]
+];
+const lista = document.getElementById("lista");
+const mas = document.getElementById("mas");
+const cancionesIniciales = 3;
+const fragmento = document.createDocumentFragment();
+
+canciones.forEach(([titulo, artista, nota, youtubeId, spotifyId], indice) => {
+  const elemento = document.createElement("li");
+  elemento.hidden = indice >= cancionesIniciales;
+
+  const encabezado = document.createElement("h3");
+  encabezado.textContent = titulo;
+  elemento.append(encabezado);
+
+  const descripcion = document.createElement("p");
+  descripcion.className = "sub";
+  descripcion.textContent = `${artista}. ${nota}`;
+  elemento.append(descripcion);
+
+  const enlaces = document.createElement("div");
+  enlaces.className = "enlaces";
+  for (const [url, servicio] of [
+    [`https://www.youtube.com/watch?v=${youtubeId}`, "YouTube"],
+    [`https://open.spotify.com/track/${spotifyId}`, "Spotify"]
+  ]) {
+    const enlace = document.createElement("a");
+    enlace.href = url;
+    enlace.target = "_blank";
+    enlace.rel = "noopener noreferrer";
+    enlace.textContent = servicio;
+    enlaces.append(enlace);
+  }
+
+  elemento.append(enlaces);
+  fragmento.append(elemento);
+});
+
+lista.append(fragmento);
+mas.addEventListener("click", event => {
+  lista.querySelectorAll("li").forEach(li => li.hidden = false);
+  event.currentTarget.hidden = true;
+});
+</script>
+</body>
+</html>
